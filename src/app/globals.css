@@ -262,12 +262,10 @@ a {
 }
 
 /* Site-wide reduced-motion guard for plain CSS/Tailwind animations that can't
-   be gated by a JS prefers-reduced-motion check (e.g. Tailwind's .animate-ping,
-   the hero's marquee track). */
+   be gated by a JS prefers-reduced-motion check. */
 @media (prefers-reduced-motion: reduce) {
   .animate-ping,
-  .animate-pulse,
-  .marquee-track {
+  .animate-pulse {
     animation: none;
   }
 }

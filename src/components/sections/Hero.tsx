@@ -160,40 +160,6 @@ export const Hero = ({ lang, dict }: { lang: string, dict: any }) => {
                     <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-[var(--secondary)] rounded-full blur-[60px] opacity-20 mix-blend-screen pointer-events-none"></div>
                 </div>
             </div>
-
-            {/* Enterprise Trust Bar Marquee */}
-            <div className="absolute bottom-0 left-0 w-full overflow-hidden border-t border-[var(--card-border)] bg-slate-50/80 dark:bg-[#151722]/90 backdrop-blur-md py-6 flex items-center z-20">
-                <div className="marquee-track flex justify-start items-center space-x-12 animate-[marquee_30s_linear_infinite] px-4">
-                    {/* Repeated items for smooth scrolling */}
-                    {[...Array(2)].map((_, j) => (
-                        <div key={j} className="flex space-x-12 items-center min-w-max">
-                            <span className="font-mono text-slate-600 dark:text-slate-400 text-sm font-bold">{dict.hero?.trustBar || 'PARTNERS & CLIENTS'}</span>
-                            <span className="text-[var(--card-border)]">|</span>
-                            {/* Partner Logos */}
-                            <div className="flex items-center space-x-12 transition-all duration-500 grayscale opacity-40 hover:grayscale-0 hover:opacity-100">
-                                <span className="font-heading font-bold text-xl text-slate-500 dark:text-slate-300 tracking-widest flex items-center">
-                                    <span className="border-2 border-slate-500 dark:border-slate-300 px-1.5 mr-0.5 text-lg leading-none py-0.5">a</span>MARTINI
-                                </span>
-                                <img src="/partners/ccs.svg" alt="CCS" className="h-[28px] w-auto object-contain dark:invert" />
-                                <img src="/partners/univera.svg" alt="UNIVERA" className="h-8 w-auto object-contain dark:invert" />
-                                <img src="/partners/medicallogistic.png" alt="Medical Logistic" className="h-8 w-auto object-contain dark:invert" />
-                                <img src="/partners/angemy.png" alt="ANGEMY" className="h-8 w-auto object-contain dark:invert" />
-                            </div>
-                            <span className="font-mono text-slate-600 dark:text-slate-400 text-sm font-bold border border-[var(--card-border)] px-3 py-1 rounded-full">{dict.hero?.uptimeBadge || '99.9% UPTIME'}</span>
-                            <span className="text-[var(--card-border)]">|</span>
-                        </div>
-                    ))}
-                </div>
-
-                {/* CSS Animation defined locally for convenience if not in globals */}
-                <style dangerouslySetInnerHTML={{
-                    __html: `
-                    @keyframes marquee {
-                        0% { transform: translateX(0); }
-                        100% { transform: translateX(-50%); }
-                    }
-                `}} />
-            </div>
         </section>
     );
 };
