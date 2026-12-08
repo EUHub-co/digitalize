@@ -15,4 +15,4 @@
 - [Data Portability](https://ai.euhub.co/en/portability)
 
 ## Contact
-- hello@euhub-ai.com
+- hello@euhub.co

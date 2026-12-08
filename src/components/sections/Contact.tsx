@@ -66,7 +66,7 @@ export const Contact = ({ lang, dict }: { lang: string, dict: any }) => {
                                     </div>
                                     <div>
                                         <div className="text-[10px] font-mono text-[var(--muted-foreground)] uppercase tracking-widest mb-1">{dict.contactSection?.directLine || 'Direct Line'}</div>
-                                        <a href="mailto:hello@euhub-ai.com" className="text-lg font-medium hover:text-[var(--primary)] transition-colors">hello@euhub-ai.com</a>
+                                        <a href="mailto:hello@euhub.co" className="text-lg font-medium hover:text-[var(--primary)] transition-colors">hello@euhub.co</a>
                                     </div>
                                 </div>
                             </div>

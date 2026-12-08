@@ -61,7 +61,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         legalName: 'Engineers Incubator s.r.o.',
         url: BASE_URL,
         logo: `${BASE_URL}/logo_dark.webp`,
-        email: 'hello@euhub-ai.com',
+        email: 'hello@euhub.co',
         parentOrganization: { '@type': 'Organization', name: 'EUHUB.CO', url: 'https://euhub.co' },
         address: {
           '@type': 'PostalAddress',
